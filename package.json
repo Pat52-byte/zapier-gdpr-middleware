@@ -1,0 +1,21 @@
+{
+  "name": "zapier-gdpr-middleware",
+  "version": "1.0.0",
+  "main": "index.cjs",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "zapier": "npx zapier",
+    "test": "node --test test/*.test.cjs"
+  },
+  "dependencies": {
+    "@zapier/zapier-sdk": "latest",
+    "zapier-platform-core": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@zapier/zapier-sdk-cli": "latest",
+    "tsx": "latest",
+    "typescript": "latest",
+    "zapier-platform-cli": "^19.0.0"
+  }
+}
